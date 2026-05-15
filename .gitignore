@@ -1,3 +1,6 @@
 # pixi environments
 .pixi/*
 !.pixi/config.toml
+converted_prodrafts
+__pycache__
+.cookies
